@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/3.0.3/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+</head>
+
+<body class="page-form">
+    
+    <main class="container">
+        
+        <form action="confirmation.html" method="post" id="data-form" autocomplete="on">
+            <h1>Coloque seus Dados</h1>
+
+            <div class="input-box">
+                <label for="inome" class="visually-hidden">Nome:</label>
+                <input type="text" name="nome" id="inome" placeholder="Nome">
+                <i class="bx bxs-user"></i>
+                <small class="error-message" id="nome-error"></small>
+            </div>
+
+            <div class="input-box">
+                <label for="isobrenome" class="visually-hidden">Sobrenome:</label>
+                <input type="text" name="sobrenome" id="isobrenome" placeholder="Sobrenome">
+                <i class="bx bxs-user"></i>
+                <small class="error-message" id="sobrenome-error"></small>
+            </div>
+
+            <div class="input-box">
+                <label for="iemail" class="visually-hidden">Email:</label>
+                <input type="email" name="email" id="iemail" placeholder="exemplo@gmail.com">
+                <i class="bx bxs-envelope-open"></i>
+                <small class="error-message" id="email-error"></small>
+            </div>
+
+            <div class="input-box">
+                <label for="iidade" class="visually-hidden">Idade:</label>
+                <input type="number" name="idade" id="iidade" placeholder="Idade(Entre 0 e 120)">
+                <i class='bx bxs-balloon'></i>
+                <small class="error-message" id="idade-error"></small>
+            </div>
+
+            <div class="input-reset">
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar</button>
+            </div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

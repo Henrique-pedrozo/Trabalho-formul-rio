@@ -1,0 +1,252 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Fredoka", sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+
+body.page-index {
+    background-image: url('../imagens/index.jpg');
+}
+
+body.page-form {
+    background-image: url('../imagens/landscape.jpg');
+}
+
+body.page-confirmation {
+    background-image: url('../imagens/city.jpg');
+}
+
+.container {
+    width: 26.25em;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color: #fff;
+    padding: 1.875em 2.5em;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    -webkit-backdrop-filter: blur(50px);
+    backdrop-filter: blur(50px);
+
+}
+
+.container h1 {
+    font-size: 2.4em;
+    text-align: center;
+    text-shadow: 4px 4px 4px rgba(206, 90, 55, 0.356);
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    margin: 1.875em 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 3.125em;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    outline: none;
+    border-radius: 2.5em;
+    font-size: 1em;
+    margin: 5px;
+    padding: 1.25em 2.8em 1.25em 1.25em;
+}
+
+.input-box input::placeholder {
+    color: #ffffffbb;
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: #fff;
+}
+
+.input-reset button {
+    width: 100%;
+    height: 3.125em;
+    border-radius: 2.5em;
+    background-color: #fff;
+    border: none;
+    cursor: pointer;
+    color: #333;
+    font-weight: 600;
+    margin: 10px;
+}
+
+.input-reset button:hover {
+    height: 3.4em;
+    transition: 0.2s;
+    background-color: rgba(255, 255, 255, .2);
+    color: #fff;
+}
+
+div .error-message {
+    color: rgb(143, 23, 23);
+    min-height: 1.2em;
+    margin: 1.2em;
+}
+
+/* Adicione isso ao forms.css para esconder o label
+   mas mantê-lo para leitores de tela */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+#confirm-dados {
+    color: #fff;
+    width: 25em;
+    background-color: transparent;
+    -webkit-backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
+    border: 2px solid #582F7D;
+    border-radius: 10px;
+    padding: 1em;
+
+}
+
+#confirm-dados:hover {
+    box-shadow: 0px 10px 13px -7px #000000;
+    transition: 0.3s;
+}
+
+#confirm-dados h1 {
+    text-align: center;
+    font-size: 2.4em;
+    text-shadow: 8px -4px 3px rgba(124, 56, 35, 0.562);
+    font-weight: 600;
+}
+
+#confirm-dados strong {
+    font-weight: 400;
+}
+
+#confirm-dados p {
+    font-size: 1.2em;
+    padding: 5px;
+    border: 2px solid #582F7D;
+    border-radius: 10px;
+    height: 2em;
+    margin: 10px;
+    background-color: rgba(88, 47, 125, 0.2);
+    box-shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+#confirmation-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1em;
+}
+
+#confirmation-buttons button {
+    width: 48%;
+    padding: 0.8em;
+    border: none;
+    border-radius: 50px;
+    font-size: 1em;
+    cursor: pointer;
+    color: #fff;
+    background-color: #592f7d8e;
+    box-shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+#confirmation-buttons button:hover {
+    background-color: #7f4bac71;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    ;
+    transition: 0.5s;
+}
+
+/* Estilos do Index */
+#painel {
+    border: 2px solid #A35518;
+    padding: 1.5em; /* Aumentei um pouco o padding */
+    -webkit-box-shadow: -4px 13px 7px 4px rgba(0, 0, 0, 0.38);
+    box-shadow: -3px 10px 7px 4px rgba(0, 0, 0, 0.38);
+    border-radius: 12px;
+    -webkit-backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
+    color: #A35518; /* Cor padrão do texto no painel */
+}
+
+#painel h1 {
+    color: #814313;
+}
+
+/* --- REGRA NOVA --- */
+#painel h2 {
+    color: #814313;
+    font-size: 1.2em;
+    font-weight: 600;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* --- REGRA NOVA --- */
+.info-aluno {
+    margin: 20px 0;
+    font-size: 1.1em;
+    line-height: 1.5;
+}
+
+.info-aluno p {
+    margin: 5px 0;
+}
+
+.info-aluno strong {
+    color: #814313;
+}
+
+#btn-voltar {
+    text-decoration: none;
+    color: #A35518;
+    font-size: 1.5em;
+    border: 2px solid #814313;
+    border-radius: 10px;
+    padding: 10px;
+    display: block; 
+    margin: 5px auto; 
+    width: fit-content; 
+    text-align: center; 
+}
+
+#btn-voltar:hover {
+    background-color: #a3541827;
+    font-size: 1.6em;
+    transition: 0.5s;
+}
